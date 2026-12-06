@@ -59,6 +59,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [GameKnot](https://gameknot.com) - Long-standing correspondence community with teams and thematic tournaments.
 - [SparkChess](https://www.sparkchess.com) - Casual play-vs-computer and multiplayer platform with unique AI personalities.
 - [Lichess4545](https://www.lichess4545.com) - Team-league hub running 45+45 classical and related Lichess-affiliated leagues.
+- [Paper Generals](https://papergenerals.com) - Free, open-source (Apache-2.0) hand-drawn browser platform for Chess and Xiangqi with beginner lessons, daily puzzles, and printable boards.
 
 ## Mobile Apps
 
