@@ -69,6 +69,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [SmallFish Chess for Stockfish](https://apps.apple.com/us/app/smallfish-chess-for-stockfish/id675049147) - iOS Stockfish client recommended by the Stockfish team, with the latest NNUE networks built in.
 - [Chess Tempo](https://chesstempo.com/mobile) - Tactics training, rated puzzles and repertoire trainer on mobile.
 - [Take Take Take](https://taketaketake.com) - Magnus Carlsen's chess platform combining live tournament viewing, play and AI coaching on iOS and Android.
+- [Chess Coach](https://mychesscoach.app) - Beginner lessons, daily puzzles and a practice bot that explains its moves.
 
 ## Variants
 
