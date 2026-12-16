@@ -355,6 +355,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [XBoard](https://www.gnu.org/software/xboard/) - GNU Project's reference GUI, still maintained for Unix, Windows and macOS.
 - [ChessBase](https://shop.chessbase.com/en/categories/chessbase-cb) - Commercial industry-standard database and analysis suite used by top professionals.
 - [Lucas Chess R](https://lucaschess.pythonanywhere.com) - Free Windows and Linux training GUI with tactics, tutors and built-in engines.
+- [KChess](https://ketansingrole.github.io/KChess/) - Rust desktop app to play Stockfish or on Lichess, review games and train with puzzles.
 
 ## Terminal Clients
 
