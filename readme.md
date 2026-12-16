@@ -100,6 +100,8 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [Chess.com Vision](https://www.chess.com/vision) - Square-coordinate and move-speed trainer for board-vision improvement.
 - [WTHarvey](https://wtharvey.com) - Free archive of more than 20,000 tactical puzzles drawn from GM games.
 - [ChessTactics.org](https://www.chesstactics.org) - Long-standing site offering thematic tactics courses and problem sets.
+- [LineCheck](https://linecheckreview.com) - Free interactive chess blunder trainer, Stockfish WASM game review, puzzles created from player's own games.
+
 
 ## Openings
 
@@ -112,6 +114,8 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [OpeningTree](https://www.openingtree.com) - Visualizes your own Chess.com or Lichess games as an opening tree.
 - [Opening Scanner](https://openingscanner.com) - Client-side tool that reveals any Lichess or Chess.com player's actual repertoire with ECO classification and win rates.
 - [ChessAtlas](https://chessatlas.net) - Spaced-repetition repertoire trainer that flags where your online games left your prep.
+- [LineCheck](https://linecheckreview.com) - Free interactive chess blunder trainer and opening training with spaced repetition.
+
 
 ## Endgames
 
@@ -119,6 +123,8 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [Chess.com Endgames](https://www.chess.com/endgames) - Themed endgame trainer with progressive difficulty.
 - [Chesstempo Endgames](https://chesstempo.com/chess-endgames) - Rated endgame trainer using tablebase-perfect positions.
 - [ChessEndings](https://chessendings.com) - Play out theoretical endgames against a resisting Stockfish, with each mistake explained.
+- [LineCheck](https://linecheckreview.com) - Free interactive chess blunder trainer, Stockfish WASM game review, and tablebase endgame drills.
+
 
 ## Analysis Tools
 
@@ -129,9 +135,12 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [ChessMonitor](https://www.chessmonitor.com) - Personal chess dashboard unifying Chess.com, Lichess and PGN games with opening trees, mistake reports and performance analytics.
 - [ChessBase Reader](https://en.chessbase.com/pages/download) - Free official viewer for ChessBase's CBH, CBV and PGN files.
 - [Chessigma](https://www.chessigma.com) - Free unlimited game review of Chess.com, Lichess and PGN games with in-browser Stockfish.
+- [LineCheck](https://linecheckreview.com) - Free interactive chess blunder trainer, Stockfish WASM game review, and tablebase endgame drills, unlimited free review and analysis.
+
 
 ## Training Platforms and Courses
 
+- [LineCheck](https://linecheckreview.com) - Free interactive chess engine trainer which train your own games with spaced repetition.
 - [Chessable](https://www.chessable.com) - Spaced-repetition MoveTrainer platform with courses from top grandmasters, now part of Chess.com.
 - [ChessMood](https://chessmood.com) - GM-taught course library with structured opening, middlegame and endgame paths led by Avetik Grigoryan.
 - [Chess.com Lessons](https://www.chess.com/lessons) - Structured video library covering openings, tactics, strategy and endgames.
