@@ -358,10 +358,9 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 
 ## Terminal Clients
 
-- [cli-chess](https://github.com/trevorbayless/cli-chess) - Highly customizable terminal client for Lichess and offline play against Fairy-Stockfish.
+- [cli-chess](https://github.com/trb346/cli-chess) - Highly customizable terminal client for Lichess and offline play against Fairy-Stockfish.
 - [chess-tui](https://github.com/thomas-mauran/chess-tui) - Rust-based TUI for local play, any UCI engine and Lichess.
 - [uchess](https://github.com/tmountain/uchess) - Themeable terminal UCI client supporting human, computer and engine-vs-engine play.
-- [c-chess-cli](https://github.com/lucasart/c-chess-cli) - Minimal C command-line interface for running UCI engine matches.
 
 ## Databases and Opening Tools
 
@@ -396,8 +395,8 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [scalachess](https://github.com/lichess-org/scalachess) - Immutable functional Scala chess API powering Lichess and many variants.
 - [Rudzoft.ChessLib](https://github.com/rudzen/ChessLib) - High-performance .NET chess library with bitboards, Zobrist hashing and perft.
 - [Geras1mleo/Chess](https://github.com/Geras1mleo/Chess) - Modern C# chess library with PGN parsing, move validation and game state tracking.
-- [chesskit-swift](https://github.com/chesskit-app/chesskit-swift) - Swift package for chess rules, PGN, FEN and engine communication on Apple platforms.
-- [chesskit-engine](https://github.com/chesskit-app/chesskit-engine) - Swift package bridging UCI engines like Stockfish into iOS and macOS apps.
+- [chesskit-swift](https://github.com/chesskit-studio/chesskit-swift) - Swift package for chess rules, PGN, FEN and engine communication on Apple platforms.
+- [chesskit-engine](https://github.com/chesskit-studio/chesskit-engine) - Swift package bridging UCI engines like Stockfish into iOS and macOS apps.
 - [kortirso/chess](https://github.com/kortirso/chess) - Elixir package for chess move validation and game logic.
 - [chessIO](https://github.com/mlang/chessIO) - Fast Haskell chess move generator with a console UCI frontend.
 - [Barbarossa](https://github.com/nionita/Barbarossa) - Full UCI chess engine written in pure Haskell.
