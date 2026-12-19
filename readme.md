@@ -154,6 +154,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [Chess.com Coaches](https://www.chess.com/coaches) - Searchable directory of verified coaches available for lessons on Chess.com, filterable by rating, language and specialty.
 - [Lichess Coaches](https://lichess.org/coach) - Free directory of FIDE-titled and National Master coaches on Lichess.
 - [IchessU](https://chesscoachonline.com) - Online coaching platform with live lessons for kids and adults from beginner to advanced level.
+- [chessboard.plus](https://chessboard.plus) - Professional platform for teaching chess online with interactive boards, video and group lessons.
 
 ## Books
 
