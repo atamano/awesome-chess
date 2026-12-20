@@ -148,6 +148,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [Chessdriller](https://chessdriller.org) - Open-source spaced-repetition opening trainer; free self-hosted alternative to Chessable's review feature.
 - [Disco Chess](https://www.discochess.com) - Woodpecker-method trainer for tactics, openings and your own games with cycle tracking.
 - [Chessbuddy](https://chessbuddy.app) - Tactics trainer with adaptive per-theme difficulty and configurable training sessions.
+- [D4 Chess Club](https://d4chess.club/?utm_source=awesome-chess&utm_medium=listing&utm_campaign=backlinks_2026) - Chess training built from your own games, with 54,000+ puzzles, Socratic coaching and a Coach Walkthrough. Free account, Premium $5.99 a month.
 
 ## Coaching
 
