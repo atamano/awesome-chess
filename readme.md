@@ -179,6 +179,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [Quality Chess catalog](https://www.newinchess.com/quality-chess) - Publisher of the acclaimed Grandmaster Preparation series and elite training books.
 - [New In Chess](https://www.newinchess.com) - Dutch publisher behind the flagship magazine and many top instructional titles.
 - [Project Gutenberg Chess Books](https://www.gutenberg.org/ebooks/subject/1677) - Public-domain chess literature, including classics by Staunton, Morphy and Lasker.
+- [Chessage Classics](https://www.chessage.com/books) - Free classic chess books in modern notation, with a playable board beside the text.
 
 ## YouTube Channels
 
