@@ -131,6 +131,7 @@ Chess has grown into a vast ecosystem of servers, software, media, and open-sour
 - [ChessBase Reader](https://en.chessbase.com/pages/download) - Free official viewer for ChessBase's CBH, CBV and PGN files.
 - [Chessigma](https://www.chessigma.com) - Free unlimited game review of Chess.com, Lichess and PGN games with in-browser Stockfish.
 - [chess.rodeo](https://chess.rodeo) - Modular Stockfish 19 analysis workspace, rules-based (no-LLM) coach and free MP4 video export.
+- [ChessAnalyzer](https://chessanalyzer.pro) - Review finished games with spoken explanations and retry mistakes on the board.
 
 ## Training Platforms and Courses
 
